@@ -108,7 +108,7 @@ If you refer to ESA-ADB in your work, please cite our paper:
 
 > Krzysztof Kotowski, Christoph Haskamp, Jacek Andrzejewski, Bogdan Ruszczak, Jakub Nalepa, Daniel Lakey, Peter Collins, Jose Martínez-Heras, and Gabriele De Canio.
 > European Space Agency Dataset and Benchmark for Real-World Anomaly Detection in Spacecraft Time Series. DMLR, 2026.
-> [[openreview.net/forum?id=bbpRMoatVO](https://data.mlr.press/assets/pdf/v03-23.pdf)]([https://openreview.net/forum?id=bbpRMoatVO](https://data.mlr.press/assets/pdf/v03-23.pdf))
+> [data.mlr.press/assets/pdf/v03-23.pdf](https://data.mlr.press/assets/pdf/v03-23.pdf)
 
 ```bibtex
 @article{kotowski2026european,
