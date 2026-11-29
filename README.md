@@ -3,7 +3,7 @@
 [![Dataset download](https://img.shields.io/badge/Dataset%20download-Zenodo-white)](https://doi.org/10.5281/zenodo.12528695)
 [![Official Website](https://img.shields.io/badge/Official%20project%20website-ai4gs.space--codev.org-green)](https://ai4gs.space-codev.org/esa-adb/)
 [![Kaggle competition](https://img.shields.io/badge/Kaggle%20competition-Kaggle-blue)](https://www.kaggle.com/competitions/esa-adb-challenge)
-[![DMLR paper](https://img.shields.io/badge/Official%20paper-DMLR-red)](https://openreview.net/forum?id=bbpRMoatVO)
+[![DMLR paper](https://img.shields.io/badge/Official%20paper-DMLR-red)](https://data.mlr.press/assets/pdf/v03-23.pdf)
 [![GitHub stars](https://img.shields.io/github/stars/kplabs-pl/ESA-ADB?style=social)](https://github.com/kplabs-pl/ESA-ADB/stargazers)
 
 The European Space Agency Anomaly Detection Benchmark (ESA-ADB) consists of three main components (visualised in the figure below for easier comprehension):
@@ -101,18 +101,6 @@ If you use TimeEval in your project or research, please cite the demonstration p
 > TimeEval: A Benchmarking Toolkit for Time Series Anomaly Detection Algorithms. PVLDB, 15(12): 3678 - 3681, 2022.
 > doi:[10.14778/3554821.3554873](https://doi.org/10.14778/3554821.3554873)
 
-```bibtex
-@article{WenigEtAl2022TimeEval,
-  title = {TimeEval: {{A}} Benchmarking Toolkit for Time Series Anomaly Detection Algorithms},
-  author = {Wenig, Phillip and Schmidl, Sebastian and Papenbrock, Thorsten},
-  date = {2022},
-  journaltitle = {Proceedings of the {{VLDB Endowment}} ({{PVLDB}})},
-  volume = {15},
-  number = {12},
-  pages = {3678--3681},
-  doi = {10.14778/3554821.3554873}
-}
-```
 
 ## ESA-ADB Citation
 
@@ -120,7 +108,7 @@ If you refer to ESA-ADB in your work, please cite our paper:
 
 > Krzysztof Kotowski, Christoph Haskamp, Jacek Andrzejewski, Bogdan Ruszczak, Jakub Nalepa, Daniel Lakey, Peter Collins, Jose Martínez-Heras, and Gabriele De Canio.
 > European Space Agency Dataset and Benchmark for Real-World Anomaly Detection in Spacecraft Time Series. DMLR, 2026.
-> [openreview.net/forum?id=bbpRMoatVO](https://openreview.net/forum?id=bbpRMoatVO)
+> [[openreview.net/forum?id=bbpRMoatVO](https://data.mlr.press/assets/pdf/v03-23.pdf)]([https://openreview.net/forum?id=bbpRMoatVO](https://data.mlr.press/assets/pdf/v03-23.pdf))
 
 ```bibtex
 @article{kotowski2026european,
@@ -128,6 +116,6 @@ If you refer to ESA-ADB in your work, please cite our paper:
    author={Krzysztof Kotowski and Christoph Haskamp and Jacek Andrzejewski and Bogdan Ruszczak and Jakub Nalepa and Daniel Lakey and Peter Collins and Jose Martinez Heras and Gabriele De Canio},
    journal={Journal of Data-centric Machine Learning Research},
    year={2026},
-   url={https://openreview.net/forum?id=bbpRMoatVO},
+   url={https://data.mlr.press/assets/pdf/v03-23.pdf},
 }
 ```
